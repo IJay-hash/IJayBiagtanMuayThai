@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Biagtan Muay Thai</title>
+
+  <!-- Accessibility & SEO -->
+  <meta name="description" content="The Biagtan Muay Thai – Training, bookings, and authentic Muay Thai gear." />
+
+  <style>
+    /* ===== RESET & BASE ===== */
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #222;
+      background-color: #f9f9f9;
+    }
+
+    a {
+      color: #b30000;
+      text-decoration: none;
+    }
+
+    a:focus,
+    button:focus,
+    input:focus,
+    textarea:focus {
+      outline: 3px solid #ffbf47;
+      outline-offset: 2px;
+    }
+
+    /* ===== HEADER & NAV ===== */
+    header {
+      background: #111;
+      color: #fff;
+      padding: 1rem;
+    }
+
+    .brand {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    nav {
+      margin-top: 0.5rem;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    nav li {
+      margin: 0;
+    }
+
+    nav a {
+      color: #fff;
+      font-weight: bold;
+    }
+
+    /* ===== MAIN CONTENT ===== */
+    main {
+      padding: 2rem 1rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    h1, h2 {
+      color: #b30000;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      background: #222;
+      color: #fff;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+
+    .hero h1 {
+      color: #ff4444;
+      font-size: 2.5rem;
+    }
+
+    /* ===== FORMS ===== */
+    form {
+      max-width: 600px;
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin-top: 1rem;
+      font-weight: bold;
+    }
+
+    input,
+    textarea,
+    select,
+    button {
+      width: 100%;
+      padding: 0.6rem;
+      margin-top: 0.3rem;
+      font-size: 1rem;
+    }
+
+    button {
+      margin-top: 1.2rem;
+      background: #b30000;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #8f0000;
+    }
+
+    /* ===== GEARS ===== */
+    .gear-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .gear-item {
+      background: #fff;
+      padding: 1rem;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .gear-item h3 {
+      margin-top: 0.5rem;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header role="banner">
+    <div class="brand">The Biagtan Muay Thai</div>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#inquiries">Inquiries</a></li>
+        <li><a href="#book">Book Now</a></li>
+        <li><a href="#gears">Gears</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <h1>Train with Heart. Fight with Honor.</h1>
+    <p>Authentic Muay Thai training by The Biagtan Muay Thai Team.</p>
+  </section>
+
+  <!-- MAIN -->
+  <main id="main-content">
+
+    <!-- HOME -->
+    <section aria-labelledby="home-heading">
+      <h2 id="home-heading">Welcome</h2>
+      <p>
+        The Biagtan Muay Thai is dedicated to preserving the art, discipline,
+        and warrior spirit of Muay Thai. Whether you're a beginner or a fighter,
+        our training focuses on strength, respect, and technique.
+      </p>
+    </section>
+
+    <!-- INQUIRIES -->
+    <section id="inquiries" aria-labelledby="inquiries-heading">
+      <h2 id="inquiries-heading">Inquiries</h2>
+
+      <form aria-label="Inquiry form">
+        <label for="inq-name">Name</label>
+        <input id="inq-name" type="text" required />
+
+        <label for="inq-email">Email</label>
+        <input id="inq-email" type="email" required />
+
+        <label for="inq-message">Message</label>
+        <textarea id="inq-message" rows="4" required></textarea>
+
+        <button type="submit">Send Inquiry</button>
+      </form>
+    </section>
+
+    <!-- BOOK NOW -->
+    <section id="book" aria-labelledby="book-heading">
+      <h2 id="book-heading">Book Now</h2>
+
+      <form aria-label="Booking form">
+        <label for="book-name">Full Name</label>
+        <input id="book-name" type="text" required />
+
+        <label for="book-date">Preferred Date</label>
+        <input id="book-date" type="date" required />
+
+        <label for="book-type">Training Type</label>
+        <select id="book-type" required>
+          <option value="">Select one</option>
+          <option>Beginner Class</option>
+          <option>Advanced Training</option>
+          <option>Private Session</option>
+        </select>
+
+        <button type="submit">Confirm Booking</button>
+      </form>
+    </section>
+
+    <!-- GEARS -->
+    <section id="gears" aria-labelledby="gears-heading">
+      <h2 id="gears-heading">Muay Thai Gears</h2>
+
+      <div class="gear-grid">
+        <div class="gear-item">
+          <h3>Boxing Gloves</h3>
+          <p>High-quality gloves for training and sparring.</p>
+        </div>
+
+        <div class="gear-item">
+          <h3>Shin Guards</h3>
+          <p>Durable protection for intense Muay Thai sessions.</p>
+        </div>
+
+        <div class="gear-item">
+          <h3>Hand Wraps</h3>
+          <p>Comfortable and breathable hand wraps.</p>
+        </div>
+
+        <div class="gear-item">
+          <h3>Muay Thai Shorts</h3>
+          <p>Traditional style with modern comfort.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <p>&copy; 2026 The Biagtan Muay Thai. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
